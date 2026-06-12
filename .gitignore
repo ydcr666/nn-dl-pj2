@@ -1,0 +1,7 @@
+data/
+*.pt
+checkpoints/
+codes/VGG_BatchNorm/reports/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
